@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carlos Miguel B. Perez - Network Security Resume</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -12,19 +13,32 @@
             margin: 0;
             padding: 0;
         }
+
         header {
-            background-color: #000000; 
+            background-color: #000;
             color: #fff;
             text-align: center;
             padding: 30px;
         }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #E60012;
+            margin-bottom: 15px;
+        }
+
         header h1 {
             margin: 0;
         }
+
         header p {
             margin: 5px 0;
             font-size: 1.2em;
         }
+
         section {
             background-color: #333;
             margin: 20px auto;
@@ -33,90 +47,108 @@
             max-width: 600px;
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
         }
+
         h2 {
-            color: #E60012; /
+            color: #E60012;
         }
+
         ul {
             list-style-type: none;
             padding: 0;
         }
+
         ul li {
             font-size: 1.1em;
             margin-bottom: 10px;
         }
+
+        ul ul {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
         footer {
-            background-color: #E60012; 
+            background-color: #E60012;
             color: #fff;
             text-align: center;
             padding: 20px;
+            margin-top: 30px;
         }
+
         a {
             color: #4CAF50;
             text-decoration: none;
         }
+`1
         a:hover {
-            color: #4CAF50; 
-            text-decoration: none; 
+            text-decoration: underline;
         }
     </style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Carlos Miguel B. Perez</h1>
-        <p>Network Security Specialist</p>
-    </header>
+<header>
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUTExMWFhUVGR4ZGBgYGB8gHRobGxodHh4aIBgdHighIBolHR0bIjEhJSkrMDIuFx8zODMsNygtLisBCgoKDg0OGxAQGzAmHyUtLS0rLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAEBQMGAAECBwj/xABHEAACAQIEAwUFBQUGBQIHAAABAhEDIQAEEjEFQVETImFxgQYyQpGhUrHB0fAHFCNi4RUWU4KS8TNDVHLSk/IXJGOiwtPi/8QAGQEAAwEBAQAAAAAAAAAAAAAAAQIDAAQF/8QALREAAgICAgEDAgQHAQAAAAAAAAECEQMhEjFRBBNBImEUMnHRgZGSobHh8SP/2gAMAwEAAhEDEQA/AB8pl3CaqgCi5NgYA/lmw9N9rYQnMRVl3KEkKGVQLcmJHLqRy64dcezg0koDMkagpBVfQQZm4uL8sIYCFm7UVFe2lQTB+yZ6HnfHEqTItx1XQZla9IKUTVrUlmctJY7WYbrH3Tjnh1Ul2ploRlsKjLGtjchmKsSP5dRvscCU0KJNNAXZTGsGJuSwFhAE7bYMq8SFemKJo6xQfUJ0qIMfCguWtInlfFKTQ/vJ6+PBPwzM/wARndWWok0iNKhTpjS8qokyIN/ywqz/ABaotWWdoLHuqAQRaILyI+7rhzwjLO9OqURBdWddXnCzO4+z5XEyN5fg1N6aO7rqJMwYDCbCAdxBm8zHlhbSZZwlSUf1/wBAqcRpAtrXtFeSKbsdYMxybugm/LYQMdLmi2ouqUSdXfL6AoAuAACT0gAt44j4hwWo6HQWqVDCqsgFlXe45D+aI+WK/nsvWYsryOyWwqWIBuALRMzM/TDqEWrshknbXJdFro10zVM0jXSojwpApVA6VFIOrWQodY95SRaNNxOBOL+zGWVG0OwYBNIse8zHWS7XaBZR3eU4nq8ApnLUqyVERmIDBBBLDTpsbzcnr3lF4nHP9pPGhxrK90NEsNPvQXWAWF991MdcZOujpm6VP9zVPgpqZaFq0qhTv0kIippBkiSbkCDG0fIi0eJVTRerU7Mii2rTIMsQR3pIlYi0z/DEYI4SqVArVcu9Q07h0IAYkn/mFwTYARNpwaUotTJStTowdCUw1MM/Kai3h5JBMmfC2FbBjaS+k1SzVSugNNaetVGpdC0yhWDCsoghxII0mCTNoOIVzNIIXWjQEggkQO8384UNI20jryxBW9m6i1gtSpVSsJMiQpVQPdYmdYvbnpsOeGPD+JUqJqUxTZHckzUi5YgTpDEGASwIJ+RxmrKx+q1LoV8eyNaplaLlVYU9SBlLM8mZpkDn3TuB7u++BUyOYSmr062lknSASrACAxk2gmbED3fG9s4bWNOkafaQxnUVqAyGJ0tvuDbSeU7nEua4U2ZppVUJWZe83aIR2gCqsg9Ilt7mMPGXwiWTBFRtIqvAM/WdXd1qMXMNUpmmCZ1WKsIMleUGxne4zVUqoyloIeV1FSSsd5SduUgmeeLFR7BDTpmi1NwwZ1VgSWgwQEaQFmzWa+2F/GuEs+pcrSL6lbvKuomkCD72vvOsRcarxyBxltha/wDOr34FXD8rmXAekvaUqIKMaakxaSTNy223hi8ZDJ1VCVKhlrEDSCpVhEiRvtNz0xUfZXhjyyt/CNMai1RWMPqGk6TA5gDfcnFi/fs0nYu9RSjg+8oUG8sFCgd7wIBg+cLPbsjCPGm+mNMhmCoLLTbQtu0IJcSTGoKDeO7MiPPBuaqIaRdiJhTcHSm1+9aeXTa+Mo1SKbk1FptU1hklYMS0THvFPi8NjiDhlRalIqQzEXZYCwN7HVYRcN44VKjoc1+V/IgzGZVWmZEyAZ73iORO1iT5HEWaoms47I2eEZyG0IdNrnaw54zi1KmrsQqNVA7uoswNpgnQB8yPPAlOolMTTUrqPxEkTGxUSvdPOx6eB7R47VOiXJUi6EAmQQCBJnkD8+f9cHNRYkCRuBbobb2gz574j4RRGZqrTLVELg7bSEYjffYb7wPPBOa4YaFQrVYKqwabESravCRefKDa9pTpmVnaO6e8QVMWjYrO0xyGGuRqPTIcUxqiywpEepIBG/racCKqQAygk3bVNzzsevrg/WSAREiAIO17jfYeA54JZJvRJ/b1T7b4zGv3zN/ZH+ul/wCWMw1y8s6vwuTyv6l+5TOL0neSQTqWTbTYkQDJ90WsLWwmTODUUqAKsGBp7vmwEWHLlcYsGbNKApbWSIWAIJBN97iBt5jlJqPFagZtLaQRaBaPDp5dMCEd7OfV7C+K01c0wpEt3QZCrEmTpPuyZubeOCTwGqiGrUYATGkQ0iPe1TpuRAInY36wcRySUuy7F2aAWLFI23+IiRbbEdLMV2psGNQoG1HWbSbSDGqD8sN2tDw9unaDadaAGNRDVKEikaMrHKCbM0QRaBFuuCHztLNKk1glemh1MEABCxpDwLNuISZtbpzWzqM1GmlGg7BSCtMupFrxEd6CTctubYqlcaAF1QI587wZtvgqFopiy8dN2i3ZTOVcvUNKotJWB0o5VQsxGsswjVbpJJNsFZnMVKoDhDUQnvGSFVftyDpANyJtYYCp1EppozFUVCI0HskKWv3n06jJ+Ik3HznT22ZG1KB2ZjUpLSWJGpxaNhpAkECY3wjgVpOt0jM076ezKUxV1aiDA1U1VSWBmwJ840nFczOfLVDTqBFLOVZmuLtEzMAL67G8GMW/jWdrZnLjSgegFgVFX+IoIEAAd4CbEXsxwhy3seqqr5muKEx3GTvCSImWAgA3/HDx4rsLuSqLCsjwuplhXWnToZgfE7QdARQSy9RJgiZ7gMRfCnPVKnZ1afZqlOoA/ZwdVPvDvSRMHmDNrcr20NTWs9PLmnQ0S2q8EBgRL6TaSIebRIiJxF7V0KzTUakXgKUexpkQZF51GD7xb0540ZpvYuTFGELFvCOO5ilQcVaupSVCrVXUwXTbQGJAkSNuRwwo8Rp1ghZRUNGTZVkoYBCkEAQYI/zRhRk6VMh1SmXDgIpY/EBvPzsOeOG4eaZakUZXaAiagZmLhhELvNzsLCZxmk3aJwzST8lloZ6kwYkrSl0cM6g6FFrEsIIBPPqb7YcZdUKVKfba7nShVWmCSuoTYHVMi1p8MVnJVWrlkWlekoNRteohhPeEksUJB2nx3xqrnyjOTrLHSoVm03j3bCwJvOF6Ov8AEUvqRaKVHL08vTqOHDVe8zUNBZSJDK6GzU1JZTMzfnGKpQ4qtEzSftHZWeoOzDCmyfGELCJtvPu4avl1R6iLNKqe8pdmlt5CK66Dy2M32NzgLK5KlS7UkQz0zVew0KgN1sO7JIEEcwBhcdx09nBKcm9PY6yVOm4RuzftlpqaqxCOGpyW6DS2rYjcCbYF4xQSoo7RKinUY1tpteZciIhpAVueIuESUGaoksjLFXRqaohtCwGgrO8Ab+uJvaXigqIwZ0TSyNCsV7Ru7I7E3UmZnVIvBM2a9nS8jljSQzioaQQ5ZQjKt5klR7rHeDYHYR1wTlTIUFArwr91iAbEargHTvaOeEPs3m20SayimrVLu5A1GJU6jYQT+jhj7O5tQraoVYLEACAZJMgm9ut4sIwSmPJB/qIfaGhVqVWK/u9GF0i4IqL5wTt/LPKeqqhw/MtRJip2SSO6pKyL2OxIPMcifLFo9okoNpq9oj0WuFVp1k2YiJ7sQCARBI2xLw7itRRqK6Bbs10mFEEBl5TfebWwsppHmZfzuyseylTs81QczCtNzAAcaSZO+5t4HHrvFMgtVdL2vKnmp/XLFfo+wlI0y4ZtT3vfQ28EeB5iN+eLFw8OaSpVjtUUAkfFFgwMc+f3DE5O2I00ULi+RehWRSeWoEGRpPdYCeYEkeWxJwQuZKuzP8JIgAzANtzBIiJEfS9g9qOHGtRUr71M9Y7p3wR7N8NFRa7VFBp1Qhg+Ilo6QfwxZSqNlscrVCfth/jp/pP5YzDP+41HrjMb3Yj8vueccWyqkBhPaTceG0hpsTMSByMnHXE6NNwql1TTDBGQSX7qhoB5hRI57gbzL2jMhZ7HUbIsKJEWJ3PjE4WtVrUGWADDagHUQsCdRabgjr6YTk+jSyyrpbBqjKSy6UqnVpKmQeW0CST1tsMMOH5nLKKqBDTGmxBYtquCjBmI0+Q9cRUcilamXIGtmIc81LMO9AsR6QAdsAZXJaKpIGpQe8Cb6YPeIUj6YaLSQsbx7XyS5YIG7UkPpDMF1lCzfysFuQDPI/LGVs1TzC1DUIRjpVKKIxUDYXi7Rz62wv4lmwBFJSKIJW7EzcgG0XYQb7RiDgOaCvIqGmwB7xYaTIt3SDqvuINuhjD1aKuHJtJ7H7cPradT9pqI0ltQ2GyhA0t8oviTL8HzD0qoSrSq02WNJUhpB5AgAEeZmLAnaHi9bs6etmRnqgM+hjaR3Zg28PDwOFtL2hqOaZUwUUU4AAEDYxF2PXew2wtSWzR4JU22v8EGRapTlKY01ixGqRGgC8Hb7Umdtjhr7N58KK9TNlqtNaYhKh1EljYJqJ0i0GORHTGV8pOtXNWYCtUWe4WMhSsyQZFgNmGAKns5mIcq2tdiV1QSDYXAAPheDbDRabFpyuMWMclxKnrWnQ1KzIC0OQsi5SPijly88c1faSrTGk0wiaGXSrSpLTpcKdvuNzbbFYakVphwwnVaDcQB+YwM7MTfy/X654oooNy48H0eiez9btQWo0qpVTOtyqqtUiWVQplgRJk3FjYbAcYo1111KiVnLIArAEqtwCdak2ifeg+ck47/AGdVCxenUkrSXVTU+5qZu9I2knSZNwF6Y9b4fxcBe6wIBAmw1QOgv8o5YMcN/J6OP06njUodo8Io1KT9nSp5cmsw0+9pUHmVIljImQYFhAw2oVpCvUQRq7M9m3eEajZSeomdjceXrHHvZ3KZy5XRVA7talCOLdfi8jPhG+PHqnsvmMvV19m2im5CMIlgCQDBNgeh5G3XC5MS+WcHqMUoLbGWW4jlqdUimazVHTUHWozim6qCBoIAZJEljcDyww4bxh67s9Sh2SuQFqIdKswPeudyepBHdHrT87wtw7O0U5ljvEkzAtMdLX6YbXqKjFRNNYLJIJJMCAyiRE36kYRpUJjdtN/A9zIznbgdpVZklqUsYiY7p90r4fzXwqz2a1VT/CDaG0MNIAJIbTL7hjvEmdO4gYLTN1EC9pXohPeQGW0sRG4C6dVxuNjI5hDxXOV5NOpbQYhTImZDC5XbbSRzPMjASZ0Taad9fBw+YUmn2YKVEaWIIamWEaai3tYGV8B5YtValXfKl6lOnFQ6mUyrapklYIA5+JkzOK3wBFqVb6UUKzTeZRZJEmx3gbYvjZwrTRaTM6MoN1Yhwb3MgzfaYw0zki4p9iThQp1sulFktScsNJiQwEgk2kkR5HlGL1w3JSoZqY0Ed0Puu1pUkfjiv8Eyihoem19iD945emHNCrqqmkqMplv4inuwoBOoE2EN162xLhFuyUbeywZPNJTYBiArnSfXYz+t8RcWolGi+oAmm0kbj6+WKb7R5Z1KuzM1PkwPu+Hlz/UYf8C48uYQZXMsFqr/AMOoeZGwPj94xySyLnxeimnoZpml1BTbtBbofDz/AF0wdlKgo0akDUSZVRzmwHlOKHxarVT+DUUh6MjwKk90g8+k+A54zJcdcqdTklIud9Jsb7ncHHKvWSTlFompcZF9/eT/AIbf6lxmPP8A+0m/xT88ZiH4/wDX+SH9xeCu/v6LmEL6kUW7pWAf5gTp0zbmJ68iMy6aytWoKSMs6YBV5a2qO7qAmw8I8QG4lRLGtV0kU1Hw7kn3QpMHkNrSThfwTizVq6sFp01UnVq2CzaNgDBi3XHtKLSGx5VGLVDlOIUWR1RPjCqye84G7BDDBY6tEnxwk4rU7Ne/q7I6gr0xDFtwHGqNPvWHTE/G+NmnWcUnRkaQNLGQAeYDX3sYjzvgCvmambpGYHYjUbGDAOkn+aBpnnAmd8Ml1Jk27SZXq9MBm0klescvHECvG2GOWydWoCyKzbKQonfqOlt8N24Zl2p0azVGZyf4l9WsgwAJ2Gw6WI5Y6W0lsq5cVbK8azlNJJ0sZvzItv0xNk8swKsCBDAqQbyDuPI4a10FNAgpqWgEBgGIBuDBH341lkCZWs0gs5CqT3bC5I+ojbCe4qE9xfAJU4lWVCmowz6yZuWBG553H0xvivG6+YY63jUDKrZTLl7rN4Jt/wBo6YWM5I0zbHeVVNYLEhQbkDp4YbikUtxWhrm+IqGVgshk/iLPx3uDuGFvPnOCOF5SpVSXCaTam5CqQwtAJgsJ6zEeGA2K6Q7IDTeQuwII9Md5PKL2ZJdVgTJsSSJgz0EDCSVITnSX2LJ7M8GdKrsy6GAgFaquWLTuqsQBaZMeeLzk2WiddR1UuAQIAIHSJ38pOKD7OZl6WaVSsSmlyRYqbhgQbmRuRj0ztaVZBSdA3Tx9OeGhNpHsejzv2qj89hNTN6klWRhuGBx517d1GRwe2106mp+z17aSJAO8SfdnkemLhm+HZMhHQPSWmCTqDpcDoYn648/FGlVLVKpQKGu+qAAx2Y7rcgT4b2wuSTdWc/rZ8oxi/IPT4o1Ts1rKKlJCGAIMrFjJW8AH4p2GHec4wtOUbKpWG6upKwknTG5Nvhnqb4r75+mtRgOQENpMte4jrEy1gcF8ZydJ6ArUYlDBggCD1U3HLbrtfCcEmeY/plQIuZpVNLVNybqs2UeY3kbbeWD8hlaTC9PWWVo07EzZSFEK0au8PC3VAcqXAItNhffnY4ZcOz9Wk3ZBoVCogbDULki8kGLzMnpijXgeMtNB/AcioI1QtPvAa4knVA1EgiIi+3Wb4jo8dq027Lsxp+HX3CoMxsdOnytvgxcu37vUDX3OonuGTBHIiByOIMpwhhR7QjVCwAG925so32vaRiMmvkl9iyNxI00R1LISklItJJEyQCRaxFrnGqPHKqKXcDsKr6IY95QwBZgyx3SRt4xOF2R0utJZAkCSe8eZEndiADAv+OOs8aVVnpwdApmGIMK0Eqd7SSPkMGMbd/BWKuX2LJx3i4eilJWpBG5WB0DmASSxJAgget8V3NLKBtyBDemK8kqtPUhOi4N7HeCDbfy2w24TxNalRqb2NS6g8zEEGBEmLdfXHN6nCp7Jzlb0M6fFWZNLnWFEAm7KOmrfT4GY5RgCmwFS2zAqfWCPqMQ1gaTFTsRbHNenbUNiMebHG4ytkp7JOyPX641hf256t+vXGYPtMnsX5rh2t1mdJGygTYRZeQkdduuF2a4U1PvOsKIkeZ2kWnBlbKO47PUNZcAAkEkCSefLc454grqulWDLVgGWJJZT1JMEHy6Rj2rd0dCb6Ahw5gNZMAXHl5HrhjwzhLaVbtNKV1ChDM1O8IkbaQ0b77DxT11akplpLyGAuAOs9bYgoVmOmGiSAGY2W/vdQBvbFFFlOEvJecpklpqcutanWeu2ioFYJpJBlQ2qTMxsNuWOuPZ2kNdBqa02y4ARAQN42IU3gg3I59MJWSmtamtNO4gAqQQxYsPeB2IPIjlOIXUGkWZtTRvBNxsGJ8Iv1541WTlb7DV4fSp6K9UsRAKy1iCBAFogE7Ej5XwwznHqVYjL0+zQ3l91nwJA8f0cLafDzmMsKiVX1a+zSnqhQoFxc2J36RiuVaehiCukg6SD1G+EcL1YFC/kMz/BXSt2IgvBYQbHw8D4H7oOFQsYI8CPHyxY+GZukBJ1Fufeki0AgGBHKSZAtGIcxw1HDVFZzUknQV94TyIm/ryOGjkrUikctakKHZtKqT3ZJA8euLL7P+yNbNor00LaywNRyNI0kfzEzuIjYCOuLT+zz2dpaO3rrqaYVG2EHeOZPjj0vK8SRoUCI2w7dnfi9PauRUR7HilSAnUygrP8tyF8YnfFby+eCOaNZGb7B0gn1VhGPYWKkcsLavAqLtqIUxfBo7IJQVI859p6NfslNJW7OD2ltttNpgCTeBy6DAK+zCU6b1qjEhqQXRESzGQJuPfKXjkfPHr6ZamtwB6YVce4Jl66Ee64IYQSAWUyAwFiJGNJM5s2FyfJHkua9mXumoA00LaJBJLFraQ0gkBYMQYOC+IcIejQMgLBBUkTLcr8uZMjkTEmC14lle0rU6iFQ4JUuCZVgG/huNyGtBAIscH8ep1xREETMuNyq82OwkGO9y38cTk2cTXbKpw/h1TslJNKZIlrjVc6doUxETH443WycixZGZpYkai1iI33mLz0wxTK1lKCmwAHeJdlXULAm5CnkombdcD8RpDM0e1RNBpwNCsSGJJGvvcyI93mNtsEWGO0EVTUfJoIg1JY28enLp674I9mC9IbAFplW2ZY2I5iee/ltgelSYwICjLqfiFhI1alIJE20nqvhhmcrXBW7VJE03XSCJiAe5H3bjYWxN3y0Lki70gThyEVGIAEHY8hsBqgD13PzxzmMjDGoATrB1I1hqGliQZ6g89m6jFqymXeIbeSfnyxKodTGgtM4fZRYvk8szmSGplqpWDSTpU2LG/xG43vfle+Dn9mdOhlnUAO4JkGRF+m89I8Ri88XrhVYspBhokW907+pwr4dw+pTpK0mTc6hzN/uOJN8XROWOhZxDKvWpnUDqXZhv6gbbeGFPCeIgA0qvvAmP118MWmlxVdQStTFjuB9Y54pftfQC1yy7TKnqDdT+HpiM8UZKkJKCq0NeyXqMbxUv7VfqcaxD8NLyJTHHBuAn/jOe85PZaTqHPcRJvEW87YjzWRE7d2pcLqGoaSCzsFF9iORg72xFV4jWqIAraaaiAKcLp5kD4h4xbA9POw0OWIVGUwRuxFzPhOPT/Ud8kzVTJFmZwEqISLq0i94A5NY2OFy5dnqxTGsau6FG/OLLpH+aMMc1xF6QqUaBPZu6vqKaWlRYeAIgkeB64SgMsz7pIm1j88NFMtFWxzxLUr6I7P7VMoFYG9oBMjaGEAzgPMuSJI0/D6csFVnev2YYkn3U52j4YHu7W2v64MrZZloMujSyrLEOTqWbMUm0TvyvbC2kxo409ld7VwpTUQJkjxGx8/6YjfMM57zT4k3tbfHROxIm9zJ70ePkQLRiMUSzQoknYC5xakZJBtOsoCqovMsT4chh/wesartlkNiwKkbiCJPhabYrD5dw1xB2vi8fs1yF3rWEnQC3QXJ+cDl7uJyghoenU5pMu2WyrKumYA8cBZbiLrVI1CB44a53J1HAVaqDUQJg2n+Xn88QZD2Yy1Es7s1ZibljCyOiDl4EnAqj16LFwnMGqCdUKOZ28sM8tSU3mfJrfTFM45xBYXXlatSmth2bwo8CtoH5x5vOEcRUoumkaIiyEr/wDjbGcjKLkWE5demKzx+jUpVAwBZG59D0P54dLnB1xzmKwdGUmARjchfbaPNuJU9WYKqDqqOCFV3BYRGomYABsAIvczsW+U4HUNKy6paArEKY+JnIWbCQBJkt5AdNk8vUftXZmOnSkMQFEySApsxt8h0wJn+M5otFHsqKLaXJJM84Fh64m6TuR5OSCjN2LM8qgFoFNmpkgm41XBA6TuPOLYrwyNXs0eG7Auqk9W8t+t4xZOK5N3oAghWViupgdJJ7w2BMG0WjveZxyVYrTC1PeKmrTOkaCsxfmJ5X3GKUD6Y0iB+GgsQupGZho07BRZpgjefkT4YuXCcimXZ+8X1sAuoiQI+1METygbc8J83wPtBHbohQ6g6kE3bV3b7A6TtNuWHb5qkFkuHIWSdpgbwAYv0wySvYzkvhjWjWQzyIsbj78bVg1RSrhlggi1iI5/hivrxAli6EFdoM2MD3r3A2gDDGhnqZAMFbmb843npg2ho5U3VnfF6CGSyEzKkxysSLdQIwTlawK+4Y6QfWZGFB4gjHTpJUE6to3/APdg85qjIs1+cm3rOBaH5IWe0Ps8KimpSEMLleRHgfzx53xGkrkBi1h3YNo6beOPXTmqEaY+s/7+uPK/afL9lmHCXpzKjoG3HoccuWCW4nNliu0Kf7Gpfz/P+mMwd+/DoMZiNyJC7P0FLOF7rMxICqAkGANl7snlynCTOUho5kiSRHS0z09eeG9DLhQJaKpYgnULhiPeEWkbGTtgjPcMqWcU2pgMAitaQBvobxvcY7boZ8uexRU1wr1LlwYM+ESVAscNKJC0lVi6hkBZVLQ9zuwMAAQSNvDE+Y4U+h5qIxRSzlQRp2sU0KZuLzHngYJXoqVnuwBoPMETa3PbcEfXGbbos1NbWvJ3TSrRQCm9nsCqwBPwjnvzm/3h16NWk5uWYgqY3h7HrINx5jwxMmYcaEbSwtp1MV0gEkd7aZ572AjbGnZalQhnl2MrAJVSb2gE3N9us4HWyWRy5PwKK+VIBkiAeW4nqPxxxSUrJp1BJEGxBA8+WD85kKqGZhp3tDTvz38wMDjIuATcD/tkx5Rth4ytGU/DIamfJCqRIEfMCJHmInyxZeBcbCUlVbETIPWSZwhy2SDJqjXFgAYuOvPEKakmNILDYXKj1Np8cbVUi0PUuMrLhmPaSpvq0xtGC+B5015dnYEmxB/AyMU+g4MiJ1C9rao3DcvIxbFh4MOzQRgI7MHqXlbVFr7eojKadXS4tLRDj7LA931t0xn9vFjJCoeiG3nf8MIczmCV3wCis1hvgSR1xkky50uNEn3sMKXGAolmgD78VHJ8HrbllUdST+WCMxRKhCwVgZgTMwbTyv5/1luPYuf1OPHHfY44nnlqw4IEMLyBPne+EHEs5SNqhDb6TMgNvtF9uUdJ66z9QoGIQEgRAERz2vaPz8MVrOZt0pv2lIEMwYEgGDB+O7AEEWmOe8YaFSds8XLl9yTaLQeNM69irlY0kBUUTCxZgCenI8jBxyM81yNRsIDq1uUWHXxF7WxWMrmisbhSJ1AGeW6gzImPl44Z0OLvCyFNpmTBFryNyOhtb5VuzkmpWWXhuZLsP4ii8EudIXaNyG0zHej0GJ6NamzQbNcalNjzEMQBflFjhPwvO0HYOwI70OKbAGLge8ui/QjkbzbDPONRlTTViac9oAdSCbi+kaRtvzjc7ixa0FJQIkyJgRve943E+fpjZzy2A/2n9TgOqq/8uqCpUNpLgaVPSwvPI+N8L8yjM9MKbRdie6I2JgdDy3vviUlfQ+Obuhhw5yKmmCTewvzsf11w2BYcokbMNx18pwqrZpKLQqrUX42ZxOwkhfC31vIxDxLipNOZIg2vPd87CesT5nBydX8nY4OMbY5lSbmCPGxwk9paCnvb9xhPMkFSJ+onCSlxUgkXM+BYnwttg7iGZJQA3gg2t5QemIcmuyb5cbrQh7J/snGYJ7d/8T6j8sbw14/JLkBZfOoCu6Mvui+o23DHaPwthdlc2Urdrdnme8CZMbkyDjVRQDZrxy/2jEDEgIQDtJPKZtPljqcSvcrHvB8sGWoypVJkKQN5M6iQPh2ABPM8yAIM5nxrYpHcAN927sEGRvvbxwJVoVEUamEMboDsLESBz874W5mqSWLGZ3wOGyqyyceIwPEwSgYALHwgQu4IgAX8d74Bo55tSySYi0mIBmPKcQpSxJ2VyNzHLBpGk77H3DaYejUzFWT3tICwDMTabDfA/F2VWXQHKMJEnUREi9hB/rhbkKyrIbnvuYHMgdTb5YPHEKS030iWsBq+LUD3o5R+WJtU+iDpKkjmjUOlYQRbUyC481AuQJvjWaHYwBpemTuI70855kfhibJZpZVRckQTFusD15xiaoiMRUapqLTpESQOStES2/44HRK6e0CZbOhlKaFUxIK2mbEEAdCem2HWUzKwATpJMDmD+WBOF8P1LVqSAEIFuZY2HyDH0wPVMX2B3I3MeGOzFhThZ6fpVxjfkfOtrGfLBOToDUGi+2KqtVlgqbEmAD4c8Gf2rVQ2JIB3gCbTEifuxnhkmdimi68ZzfZZd4307eBscVU8TSKatq0MSGkEQ0WEmbeItfA+TzTOyhmLBgZB5CTIJi/r4YI1hZpkluctpmdrHx6ePicSz4H2cPq0tSYwbMB6L0jp1sSBIJkEEyxkd4EATJs22EtdEFQABNJk8wtwtwxg7gkbi/SMTV67LqloLQQYH2YsbDY8uvPEvFHSrQpaVdKlIkONP8NlPulSWmYiRtacQjFo5VOLF/Fkoq1J6S6kIEr46oNiZm4xOFpGmWTTBjSO8PiK7QCCPivBBPO+Iq7IKNUBpYiQDZlK7XMEmRt44FpU1K0A6lZGpiBJ0qSZC6oJIPONumHXQvFS2gnKZWvTOsAJ2q906T3lk3AF91I6m9sOclmMxSIhqauylSxuKiaQsOjMRbbaQV2thMhRgWKsO9sVUd3dYtGq4hdQ3m+OsvoZtTDu3CrqJKSTaT43mIvgk532PMvSdFptIcRoi2yXgqQdWwG3mLHDXiFKqyGotJWDXAUAWY6iAGI0wbCx3NiLFXRJamlSjRnsnKtckO9r6YsChUGOk9ZfUs+xYoqaFUAaHEsSe8SGFogi2Ak7ApKLtFMbiVYw3ZAsdiNXe1SYUTuQT8OHCwb16dSnNwTEKNiTTcCfmOdsF5ynlDUDVkBI3lSReZDAK0CTN+eOq1PL1wSCLWBOqwOwIaIHgQMCTXbR1z9RCS6BM/wlKFWlp01krRp0CIUe9I1DSejFt56RjvieVbtNEaOmqBAXqR0HSZwRk3p0n001FNWsz+8si9xYgW+1FziLilam794axSMSgiZi/ZmCDfm3LnjnyS5JUQnPSSBuxbrlv/u/LGYJ/e8t/wDU+dP/AM8axLi/InEq3EuE1KepzRVEUQCrSBy3MFj4x1wlypIYabQf1z2xZPaJjVJAUWkhma9/Ecr732wlXKaTpJVZtqO/9B649GzoR1xDMrqPWNv64V5USSSRPIflhvX4axMLsY7xmY5krAgjp9cD5nghVp7Tu9dP/wDRj1jDcrGUKIKVYyQpi/z/AKYJy9BlaDIPKB5jnsPn0jHBylFTGsid9Ufes4l/fUDRrEC2xIMeE7YDXgO10BZrLhQCDJN9t/LyxJw7JvUFhabsbAWvfna8DwxoVackEkqeYF58px3lM+1OQmzAAjqJnnIBIETHM4FOhkk3sIp5LSIMX1RtyiDviN8m6EPe156GevmMSU6ykgsBT8V1XnlJJ2/3OCadCQYYRIUeIJgDC0yUlbHHC1dqDALdyXgWkrIkDkBqPqcBHKX0m7NceBG4nHoPAOCVGyYeez0HW1SJV0BcsoWJkRc85wBmuDJUhqAFOjVGpap37TVBTSWm/KMd+N0kjvx1wSPPVQq+mx0NPl1GDs7RhGCCQ0aeoPP6DDHi/DmUvURWpFAQ4qoQX0wBUAG6zafHAmQyVbMU1RkE6g2kQCEPx72Aw6Y2iXheVIcNEQukA2knA/tDT012RgdDIrQORmOvVenyxduE8PUU+2hqtFQApRCWDTpO4Gxm84S/tZ4N2P7s0kkqySfijSZjkRqII8MTzNOJPPFPHQgyWf7DSzqtQHUGliFYG0wCLqYjppmLXZ5arTUkVKetSkd0ldJIGk2B1GLkCxjVscVZ6lUQ0wfe5SOUg7j0tf5c084WGljCzJ84tEc55/zHljio81wLrxPKGoq1qtJQtcArGge7KyBTNrgWIE6uuIqXsqSQ603urMoEtKz7ygjZT7w5W6iUmU40CSpCljMOw5mARuIkSLeHoxoe0b0CrCoSafuHfTzAgmArEiQLHeTha2TSaYy4fwnWGJelT7MaiHaC08hE6jIHzXwxDmKQQa3gFzp1HSbt3RpYgEDmZnaeWI62cavSZ9IJqNqKlTBJN5hgInotheMKeJI8qGVTNtCgxyi+skz1kTgxLQ4yg+S2OqPbZclEszEl0R26i4XR0tzicPV4bpBzIqkkA393UJMaja4aeVjvzGPPcvxKpKMHdey7oBLFQCdr/D4eWLd7Q8RD0lppqSoDNRthESCpDSTIFyNsVTd/Ym8bVID47mwaisdbrAkgAk3g93Y9LAHffHPDcvlypKh6ag98zEk/aER6eB3wrqUmaTUBIQT8MkwImxsRG4jw6b4bUpjLxVeDqOhZG5G5AjmOY54Sh+CS2E0uI1EDmnUVlWyow+vh8+eG1bKdswzNBlBAuI3AEMCDufCNiPA4rGbrJtSkFrtAn6+vL/e2eynBmehTq0n7xY6hpB7wPNfkYPUeGITgluhXFRViLtcz/wBP+vljMX3ta/2sv/oP/wCzGYnxj4ZuaKVS4I1dtbsEQm2kEzyMTyEdcNjw400imiED49B1b/ak3xa+BpSqUWQQGJhdgPBfcOkzykYcHhkEUa2pA6yWkbiOeplIHiByx28UdijR5Dx/OJSgAM1Qe8GgDboL/XFUzGfqPYs0fZkwPTFr9r/Z6rSq1HPfplj3xcT0np0OKz+72nBSQdi4g9caAwx/ciepHh+e2CU4MxA0/Uj8zhg8WJwuDcooGl4JAN78sFfuZHS3iIv4nnhzwzgNZx7gN/eYgb9OvpjGcRNn6YK0yJ8Z5nfbwx09FVIE7AW8Yn8cOuLez9WkEJUFGJCMLqTax5qd+XLfEWVyK1aq9oUUOw1MWgAE3N1Fo87YDehVBtnrHDsqlDL0BJrZnK0i9OkrQWSoADqte5JtyjecCcYCsf8A5nXVpV2RUoKk9i4F+8rg+cDnhq9UkuuXHZ1KJAavVQd+iSXIVgDI8LWjCk5mjSVqtLQmUrajWY9oahdiV7gBJBnw64kvUI6lAW+0WZOgPXWj+901YIwQlFQtCqS7RrIDEHSYAbC32SrVjSWtro0VFUJVqGmWeqJhFJS/Zy2m8crnEHtnXFDLvlrdkSpogEllANy7N8RJawFh547/AGe5Z01V3pO6qummTK05Y2E7CTA1ERMThlmb+r4A/B6JTaoGRiiUMyq1Fo5YMNNRRMEqCAOZieQ6Wq37XMoHySEBQ6ZgdqBNqlSmxcAnl7u3TFnpPpZBUdqtWs7ihW7NS1DWo7jQdwZ5bT0wL7a8M7bJmhVZgyGnqq2VarGO9PUaQPXDc0yc4uqPn6sjAQxjGjWYDST3fu8cegt+z5ChAqEMhuTUBVhFgqxuPP06dN7BIVVmqG1iggMSPTugjmQ3rjaIcGefZYE3Bj8cG8J4s9F9RRWvIVgSDfaJuD052xd/7iU1ljUaGHdCOJXweUv6AbHBeX/Z/RETUbVIIdHIQW5qVJ6z54DB7dlPGdZgQFIMaiPcu1yINgoP66wUQzPpBFvGRbx549Mq+xeWMD+Iw2Pf+5lUEA+IxKnsTk1K1VpkqPepmq0/6gNue874m4sR4XVI8wzdUq0mOnjHp92AalVdgNJAsZPyjl6Rj2DMexnDj3zqI3NMVWkE8w+kTHT64HHsHkNGsaydWxqgmPFQoO3MHGjGS7GjCaPKzUdhAOmqB3YN3A+H/uFyOotyEh1axUBTMi5B6kRcHnGPaKvsZwc6WIYMbGKtYkGP+76eOAqvsFw95Xtnue7LDujwYrq9DIxVUU4HnXstmE7Q6o0gcwDNjbr/ALjDXN8cakpGWdkBqKKgm0i49LgGN4g9MWmj+yXLbjM1hNtRNMrHkFE+cjDHJ/sipqCgzTMDHwC3rq8egwZfYnLFbsQf3lr/AGKH+k/njMXD/wCFif8AUH/01/PGYS5Ceyym5Cm6y2p1aSYPnO2LBw7jLKR2smd7m/gbgnGVuHgyRY4X1kK2YR93zwbOsuS8ao1Dp1LTDCGALR56ARf54V8S4Bkncs1Nag/kGkk9Cy6T8pxVWofzGN/0d8S0nqBdOu3l90YNmG9T2VyzMvZJ2c2gkELPRmMGb7jnzxqp7H0FlajMGW+pqkCOgCqfocInzdUW7Ro88cNmam5dz/mIweSBsf8A9j5VBYIpW0s0sf8AtGwHpOCX41p72pKhAhdUNp8uQ/pipEsdvqfwnEqoxAVZJPIfkMDkYfNxik7saa6QR3i0e8feIiIH5YGHD6Df8tCeoMGTzMHCY8JqU1JYETeRMd4T88Q06bdfoPvwORtlvyOUSmwCtV0JfSKpA84BsP64oGYz2Yaof49bTO3aNEA2G+HAZtpgeFvuwBTogm++Ekl4OjDsfexWTos1WpVCsw0hWb4CZlxff8sXCrn10kVKmpdJVSpg9AZgz63x53w4BWgkjV0JG3lh2iiIv6/nhl0JkX1AXDvaOrlnqNpQ6yBUbvS2kQDAYCYtIHTB2Y4s1XJ9lSACKdQiSbmdyTacV3jv/Fa1rfcMNfZeNJFvIiZ88TSSei7jyjYGHYADBGWrnmb+G/3RiyNwum7GKUiNQAHzHdPLe+IRwhJsljcb/ftOK0cgspZ1Ra04JbNWj8R9N5wWOE0xfYxvJiORvywTS4NS/lbpc+o8OoONTALcrmh9rHVXNxzv+r4c1+C0EUR3yPh1b9YJ+WDcv7O5V4Pei4BBAht9O0ahyOxvjUwlTGfSL/r6Y7TND3gu1pHjiz1PZHLkgoTESRM+t4t1Ezgx/Z+noamrFFYjoYkbGVup5GZwOJrKgnEqaiNNzeZi/wCOMPECW5W6zPl0w1b2TQNpZ3Jm4GmB6kSZ8AfHrjZ9nno6glTut/iKDI/Aza83j0NGTI/7TVo5DbGqvHNBszehvGKf7S06mWemi0XL1JIMsAoECIBMtM2O0XF8MMnki63uZiLF5gclI22mMYJYf7z1P8R/164zC7+7z/4VT/Q354zGBoYiof8Ab9fdjbQZm366YlK+GNaBjUawKrw+m5uN+kj7ovgduCryZh6z9+Ghp43pxqMKafA05u58o/Fcdf3fT7T+Vv8Axw4pjwv1xLonGoAqy3BaSkSrN4Enn0iMWTKU6CAAaEB3gAfNYJ38yItbYDsccsvT7/6YAUNu2oTHLe4O8yIjxJ35HwwBmuHZUiIQ9TAB584kfDJ+sYHFM9TjfZTghBE4Bluc/wCVjb1P9MUT2gFPL5mohqMAIIBBNmE2KqZ549HSh0x5t+0AU1zTdqre4pUg8oj7wcXwVy2l/EnNuK0wPLZ/+KgpU9YkEzub3mP0Mek0MuohlRY32Bn6zjzPhefPZFMujG+5ufWPoTj0j2bqE5anqMso0kzzH9MV9TG4p/8ABMT27Kf7V93MkR7yqRJAnlaSJ2wR7PqwM6ee1vwOFftbUq1s27UWMIOzIVoupMyCepOIOE0swQZJAE3JC7eUH540PSwaTadlH6qa+lUeu5fhjVVOneedh8xcHGm4PXE/wx6HwgxJ2PMYRezGQam9LNtWLsFNuoYbFiSSOe3IYv1Di6tHdN+Qv+GOVqnQe9lUOUbYqyny68r8vPHa0XERAjaMW19Dmdj1jAtTJjeRhbDSK6oa1ha+334LyteogiVIIi45DbY7id8MP3a/PGuxEzA/XhjOQaBW4hVJsEF5nSZnrvzxxTzlURCraRz2PK5NvDElfL2kH0wMFIO/pyxrDR2+bdoBXa2528b2g8/DB9EVmEFVMXDEmdoEEA3i2+xwC6HfDXKcRbTBA+4/jONYGjjMcOJQ6qY1CwZGlhaJAZfL5YAyuWp0qYp6QAtzrEE9WJP3zh5kc+XMER4df64kz2ki66ovEfUYZMUr/wDa2X/xU/8AVP8A5Y1ifTlv8Gn/AK/6YzB5GpifQcdqlr4knljDRvhRjkKDjYp+WJkpiNrY4NMbzgGo4FNd74wJjGfwxyGxjHRXHDEY7icaWnjGOFONExicLjRp4xgZswBhFxzgxzbB0C9yAdcx4RAMnw8MWCpRxE/FspRVVeuFc2KQJ3NyjbjxxTHPjK0LKNqhNW4A60tIZJmAQtp6RMT0wbkKNOgDSpmQGNySdR5mT+FumGfGsur0FZauosRoi3dO5AB2IwhfhzgQuKZcznpsWGNR6KJnODM1d2FQamYkg9SZIkePhgjJezUmatYoJjSBv/mJ/DDHP8PYAirl+0G/aJAqD/NafmMeh+z2WpU0QCmR3RDRLEEAyS3e+p/LojnhWl/clLFLyB8LohaSKBCgWHh64LDRtvg7O5Xd1BC2BtF+vrgUU/PHDN3Js6I9BWRzX2uZ3Mkj0w6puhN3B+mK+qHljDq6nChLZT0naDjbUVPIfLFYy9dlupIOGlHip5rPjtggpk1fhwO2FlTK6TtJw8o5tW5wehx1Wy6tuMCjWVlz547o1Y2w0qcLa+l7HkcDVeGtG34/r5YwbN0dJMtPpv8ATDVKUKblxGxMz6nCOnlmGzfj+NsHZWuy7/0xjNAv7gn/AEx/1YzDbtl+0P8AVjMEUqhA5Y0VM4INCAOeOwvgPLAGBkPrjojG3idgPLEc/o4wGdqo542R0i+OlfGm+/ANZyR5DHLHxx0RFjPyxxUSdrYFmOyZ/LHQTHCUiOZxy0g7mMazWdRe98DZ7hlCsB2tKm8balB+/BQJNsbXLiL4JrIOG8LoUlilTRBOyAAT6c8GmkDjAg2nEi0+hGMYhOURhfHDrWRQKehwNg5KkDoHUG3gQcEQQd8bmf1GCEX8PbOs7Gu6BDYIpLR6kD5wMMmXpjlVxJGCEjVOuN+eNjHdScYxEyYkRYG2NohwTSHXAADpUAN8McpWnY/PETUEPLHP7oAZUxg0YbKcY2ABm2WxXBH7wrWvf9b4wtEVTMAfBP4/TA1WoGMkAeI/G2DP3WNjgPM5UjvAiOkfWIwAo7/h/aX5/wBMZhdoXr9MaxqNRC3u46PPyGMxmGGA15+uO0xmMworNr+vnjVTY+WMxmAKQ0NvTEiYzGYQxJjTbemMxmCgkdHfBh2xmMwwUQVcSL+eMxmMYiOCExmMxgs6546xmMwQnCYkH5ffjMZgmCkxvp64zGYyB8kmWxOcbxmCA1m/dwDS2GMxmA+zDWljjM7jGYzGAuwbGYzGYxQ//9k=" alt="Carlos Miguel Perez" class="profile-pic">
+    <h1>Carlos Miguel B. Perez</h1>
+    <p>Network Security Specialist</p>
+</header>
 
-    <section>
-        <h2>About Me</h2>
-        <p>Hello, I'm Carlos! I am a beginner in network security with a passion for protecting data and systems from cyber threats. I'm currently learning and improving my skills in network security, and I hope to grow in the field and contribute to the security of online environments.</p>
-    </section>
+<section>
+    <h2>About Me</h2>
+    <p>
+        Hello, I'm Carlos! I am a beginner in network security with a passion for protecting data and systems from cyber threats.
+        I'm currently learning and improving my skills in network security, and I hope to grow in the field and contribute
+        to the security of online environments.
+    </p>
+</section>
 
-    <section>
-        <h2>Contact Information</h2>
-        <ul>
-            <li>Email: <a href="mailto:carlosmiguel.perez@gmail.com">carlosmiguel.perez@gmail.com</a></li>
-            <li>Phone: 09865355736</li>
-            <li>LinkedIn: <a href="https://linkedin.com/in/carlos-perez" target="_blank">linkedin.com/in/carlos-perez</a></li>
-            <li>GitHub: <a href="https://github.com/carlos-perez" target="_blank">github.com/carlos-perez</a></li>
-        </ul>
-    </section>
+<section>
+    <h2>Contact Information</h2>
+    <ul>
+        <li>Email: <a href="mailto:carlosmiguel.perez@gmail.com">carlosmiguel.perez@gmail.com</a></li>
+        <li>Phone: 09865355736</li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/carlos-perez" target="_blank">linkedin.com/in/carlos-perez</a></li>
+        <li>GitHub: <a href="https://github.com/carlos-perez" target="_blank">github.com/carlos-perez</a></li>
+    </ul>
+</section>
 
-    <section>
-        <h2>Key Skills</h2>
-        <ul>
-            <li>Network Security Basics</li>
-            <li>Firewall Configuration</li>
-            <li>Penetration Testing (Learning)</li>
-            <li>Cryptography</li>
-            <li>Threat Detection & Prevention</li>
-        </ul>
-    </section>
+<section>
+    <h2>Key Skills</h2>
+    <ul>
+        <li>Network Security Basics</li>
+        <li>Firewall Configuration</li>
+        <li>Penetration Testing (Learning)</li>
+        <li>Cryptography</li>
+        <li>Threat Detection & Prevention</li>
+    </ul>
+</section>
 
-    <section>
-        <h2>Work Experience</h2>
-        <ul>
-            <li><strong>Network Security Intern</strong>  ABC Cybersecurity (2023 - Present)
-                <ul>
-                    <li>Learning about network security concepts and tools.</li>
-                    <li>Assisting in setting up firewalls and intrusion detection systems.</li>
-                    <li>Conducting basic vulnerability assessments under supervision.</li>
-                </ul>
-            </li>
-        </ul>
-    </section>
-`
-    <section>
-        <h2>Education</h2>
-        <ul>
-            <li><strong>Bachelor of Science in Computer Science</strong>  University Name (Year - Year)</li>
-            <li><strong>Certified Ethical Hacker (CEH)</strong>  EC-Council (Year)</li>
-        </ul>
-    </section>
+<section>
+    <h2>Work Experience</h2>
+    <ul>
+        <li>
+            <strong>Network Security Intern</strong> — ABC Cybersecurity (2023 - Present)
+            <ul>
+                <li>Learning about network security concepts and tools</li>
+                <li>Assisting in setting up firewalls and intrusion detection systems</li>
+                <li>Conducting basic vulnerability assessments under supervision</li>
+            </ul>
+        </li>
+    </ul>
+</section>
 
-    <footer>
-        <p>Feel free to reach out to me if you'd like to discuss opportunities or collaborations!</p>
-    </footer>
+<section>
+    <h2>Education</h2>
+    <ul>
+        <li><strong>Bachelor of Science in Computer Science</strong> — University Name (Year - Year)</li>
+        <li><strong>Certified Ethical Hacker (CEH)</strong> — EC-Council (Year)</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Feel free to reach out to me if you'd like to discuss opportunities or collaborations!</p>
+</footer>
 
 </body>
 </html>
